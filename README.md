@@ -32,11 +32,13 @@ The access code works once and changes after every connection.
 
 When someone at the shared computer uses the mouse or keyboard, they have priority. The connecting side's cursor then moves onto theirs and shows "Someone is using it".
 
-The shared side can turn control off at any time with the **Allow control** switch on the home screen; the screen stays visible, but the mouse, keyboard, file transfers and clipboard sharing stop working. Only one connection is accepted at a time. Received files never overwrite an existing file.
+While someone is connected, the main window on the shared computer steps aside and a small bar stays in the corner of its screen. It shows who is connected and for how long, and has **Chat**, **Control** and **End**. After ten seconds it shrinks to a small tab at the edge of the screen and opens again when the person there points at it or a message arrives. Only the person at that computer can press these buttons; clicks from the connecting side do nothing.
+
+The shared side can turn control off at any time with the **Control** switch on that bar; the screen stays visible, but the mouse, keyboard, file transfers and clipboard sharing stop working. Only one connection is accepted at a time. Received files never overwrite an existing file.
 
 ## Chat
 
-The person at the shared computer chats from the bubble in the bottom-right corner of their screen. The person connecting uses the **Chat** button at the top of their window; it lights up when a new message arrives. If the person connecting clicks the other computer's bubble by mistake, a note on their own screen points them to the Chat button instead.
+The person at the shared computer chats from the **Chat** button on the small bar. The person connecting uses the **Chat** button at the top of their window; it lights up when a new message arrives.
 
 ## Security
 
