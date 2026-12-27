@@ -32,13 +32,13 @@ The access code works once and changes after every connection.
 
 When someone at the shared computer uses the mouse or keyboard, they have priority. The connecting side's cursor then moves onto theirs and shows "Someone is using it".
 
-While someone is connected, the main window on the shared computer steps aside and a small bar stays in the corner of its screen. It shows who is connected and for how long, and has **Chat**, **Control** and **End**. After ten seconds it shrinks to a small tab at the edge of the screen and opens again when the person there points at it or a message arrives. Only the person at that computer can press these buttons; the connecting side sees a "not allowed" pointer over them and its clicks do nothing.
+While someone is connected, the main window on the shared computer steps aside and a small bar stays in the corner of its screen. It shows who is connected and for how long, and has **Chat**, **Control** and **End**. After ten seconds it shrinks to a small tab at the edge of the screen; clicking the tab opens it, and the **–** button makes it small again. The connecting side does not see the bar, the tab or the chat on the shared screen, and its clicks there go to whatever is behind them (Windows 10 version 2004 or newer; on older versions they stay visible but cannot be pressed from the other side).
 
 The shared side can turn control off at any time with the **Control** switch on that bar; the screen stays visible, but the mouse, keyboard, file transfers and clipboard sharing stop working. Only one connection is accepted at a time. Received files never overwrite an existing file.
 
 ## Chat
 
-The person at the shared computer chats from the **Chat** button on the small bar and can minimize the chat at any time; an unread count stays on the tab. The connecting side does not see that chat window on the shared screen (Windows 10 version 2004 or newer). The person connecting uses the **Chat** button at the top of their window; it lights up when a new message arrives.
+The person at the shared computer chats from the **Chat** button on the small bar. A new message opens the bar for ten seconds, unless that person made it small; then only the unread count on the tab goes up. The person connecting uses the **Chat** button at the top of their window; it lights up when a new message arrives.
 
 ## Security
 
